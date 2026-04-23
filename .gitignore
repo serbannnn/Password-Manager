@@ -1,0 +1,18 @@
+# Python cache
+
+**pycache**/
+*.pyc
+
+# Data
+
+data.json
+
+# Images cache / OS junk
+
+.DS_Store
+Thumbs.db
+
+# Virtual environments
+
+venv/
+env/
